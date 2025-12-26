@@ -6,7 +6,7 @@ app = Flask(__name__)
 # List of URLs to request
 URLS = [
     "https://opinionnet.onrender.com/",
-    "https://requeter.render.com/"   # add more if needed
+    "https://request_automation.render.com/"   # add more if needed
 ]
 
 # Dictionary to store last status and time for each URL
